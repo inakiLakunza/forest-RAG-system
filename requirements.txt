@@ -1,0 +1,32 @@
+# Core dependencies
+openai>=1.55.3
+python-dotenv==1.0.0
+
+# Web Interface
+flask==3.0.0
+
+# Database and Vector Store
+chromadb==0.4.22
+sqlalchemy==2.0.25
+
+# Embeddings and ML
+sentence-transformers==2.3.1
+torch==2.6.0
+torchvision==0.21.0
+Pillow==10.2.0
+
+# Data collection
+requests==2.31.0
+beautifulsoup4==4.12.3
+wikipedia-api==0.6.0
+
+# Knowledge Graph
+networkx==3.2.1
+matplotlib==3.8.2
+
+# Utilities
+tqdm==4.66.1
+pandas==2.1.4
+numpy==1.26.3
+pydantic==2.5.3
+sniffio
