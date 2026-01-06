@@ -55,16 +55,16 @@ The system uses **ChromaDB** and **NetworkX** to find species based on descripti
 
 **Example 1:**
 
-<img src="demo/pinus1.png" width="160"> <img src="demo/pinus2.png" width="160"> <img src="demo/pinus3.png" width="160">
+<img src="demo/pinus1.png" width="250"> <img src="demo/pinus2.png" width="250"> <img src="demo/pinus3.png" width="250">
 
 
 **Example 2:**
 
-<img src="demo/oak1.png" width="160"> <img src="demo/oak2.png" width="160">
+<img src="demo/oak1.png" width="360"> <img src="demo/oak2.png" width="360">
 
 **Example 3:**
 
-<img src="demo/fungi.png" width="160"> <img src="demo/european_wildcat1.png" width="160">
+<img src="demo/fungi.png" width="360"> <img src="demo/european_wildcat1.png" width="360">
 
 
 ---
@@ -74,11 +74,11 @@ Using **CLIP embeddings**, the system identifies species by matching an uploaded
 
 **Example 1:**
 
-<img src="demo/mustela1.png" width="180"> <img src="demo/mustela2.png" width="180">
+<img src="demo/mustela1.png" width="380"> <img src="demo/mustela2.png" width="380">
 
 **Example 2:**
 
-<img src="demo/eagle1.png" width="180"> <img src="demo/eagle2.png" width="180">
+<img src="demo/eagle1.png" width="380"> <img src="demo/eagle2.png" width="380">
 ---
 
 ## Prerequisites
